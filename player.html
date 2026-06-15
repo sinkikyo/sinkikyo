@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>kiki的微博 - 模拟页面</title>
+    <style>
+        body { font-family: "Microsoft YaHei", Arial, sans-serif; background-color: #f5f5f5; margin: 0; color: #333; }
+        .nav-bar { background: #fff; border-bottom: 1px solid #e0e0e0; padding: 10px 0; position: sticky; top: 0; z-index: 10;}
+        .nav-inner { width: 960px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; }
+        .logo { font-size: 24px; font-weight: bold; color: #ff6700; text-decoration: none; }
+        .search-box input { width: 240px; height: 30px; padding: 0 10px; border: 1px solid #ccc; border-radius: 4px; outline: none; }
+        
+        .container { width: 960px; margin: 20px auto; display: flex; gap: 20px; }
+        
+        .main-content { flex: 1; background: #fff; border-radius: 4px; padding: 20px; box-shadow: 0 1px 4px rgba(0,0,0,0.05); }
+        .user-header { display: flex; align-items: center; margin-bottom: 20px; border-bottom: 1px dashed #eee; padding-bottom: 15px; }
+        .avatar { width: 80px; height: 80px; background: #ddd; border-radius: 50%; margin-right: 15px; display: flex; align-items: center; justify-content: center; color: #999; font-size: 12px;}
+        .user-info h2 { margin: 0 0 5px 0; font-size: 20px; }
+        .user-stats span { font-size: 13px; color: #888; margin-right: 15px; }
+        .user-bio { font-size: 13px; color: #666; margin-top: 5px; }
+        
+        .post-item { padding: 15px 0; border-bottom: 1px solid #f0f0f0; }
+        .post-meta { font-size: 12px; color: #aaa; margin-bottom: 8px; }
+        .post-text { font-size: 14px; line-height: 1.6; margin-bottom: 10px; }
+        .post-actions a { font-size: 12px; color: #999; text-decoration: none; margin-right: 20px; cursor: pointer; }
+        .post-actions a:hover { color: #ff6700; }
+
+        .sidebar { width: 280px; display: flex; flex-direction: column; gap: 20px; }
+        .sidebar-card { background: #fff; border-radius: 4px; padding: 15px; box-shadow: 0 1px 4px rgba(0,0,0,0.05); }
+        .sidebar-card h3 { font-size: 15px; margin: 0 0 10px 0; padding-bottom: 8px; border-bottom: 1px solid #f0f0f0; }
+        
+        /* 【重点修改】为可点击的列表项增加样式 */
+        .list-link { 
+            font-size: 13px; color: #555; padding: 6px 0; 
+            cursor: pointer; display: flex; align-items: center; 
+            text-decoration: none; transition: color 0.2s;
+        }
+        .list-link:hover { color: #ff6700; }
+        .mini-avatar { width: 24px; height: 24px; background: #eee; border-radius: 50%; margin-right: 8px; display: inline-block;}
+    </style>
+</head>
+<body>
+    <!-- 顶部导航 -->
+    <div class="nav-bar">
+        <div class="nav-inner">
+            <a href="#" class="logo">微博</a>
+            <div class="search-box"><input type="text" placeholder="大家都在搜：G2输了"></div>
+        </div>
+    </div>
+
+    <div class="container">
+        <!-- 左侧主内容 -->
+        <div class="main-content">
+            <div class="user-header">
+                <div class="avatar">
+                 <img src="kiki_avatar.jpg" alt="Kiki头像"></div>
+                <div class="user-info">
+                    <h2>kiki</h2>
+                    <div class="user-stats">
+                        <span>关注 128</span>
+                        <span>粉丝 342</span>
+                        <span>微博 45</span>
+                    </div>
+                    <div class="user-bio">📍坐标：义乌市 | ☕ 我爱琦琦小宝宝。</div>
+                </div>
+            </div>
+
+            <!-- 微博动态流 -->
+            <div class="post-item">
+                <div class="post-meta">今天 10:30 来自 iPhone客户端</div>
+                <div class="post-text">淡淡的就会顺顺的。[图片]</div>
+                <div class="post-actions"><a>赞 12</a><a>评论 5</a><a>转发</a></div>
+            </div>
+            <div class="post-item">
+                <div class="post-meta">昨天 22:15 来自 微博 weibo.com</div>
+                <div class="post-text">希望领导的茶叶找到，不要装监控影响我端午出去玩。</div>
+                <div class="post-actions"><a>赞 4</a><a>评论 8</a><a>转发</a></div>
+            </div>
+        </div>
+
+        <!-- 右侧边栏 -->
+        <div class="sidebar">
+            <div class="sidebar-card">
+                <h3>TA的关注</h3>
+                <!-- 【重点修改】使用 <a> 标签包裹，href指向对应的HTML文件 -->
+                <a href="doctor_lin.html" class="list-link"><span class="mini-avatar"></span> 2111111</a>
+                <a href="weibo_official.html" class="list-link"><span class="mini-avatar"></span> 0v0</a>
+                <a href="old_shop.html" class="list-link"><span class="mini-avatar"></span>April</a>
+            </div>
+            <div class="sidebar-card">
+                <h3>TA的粉丝</h3>
+                <a href="anonymous_user.html" class="list-link"><span class="mini-avatar"></span> 匿名用户_9527</a>
+                <a href="sunshine_boy.html" class="list-link"><span class="mini-avatar"></span> 0v0</a>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
